@@ -638,3 +638,36 @@ uvicorn app.main:app --reload
 
 This guarantees a clean database state.
 
+##  Live Deployment
+
+The service is deployed on Railway:
+
+Base URL:
+https://dino-ventures-production.up.railway.app
+
+Swagger Docs:
+https://dino-ventures-production.up.railway.app/docs
+
+### Example Endpoints
+
+Get Balance:
+GET /wallets/{user_id}/balance?asset=GOLD
+
+Top-Up:
+POST /wallets/topup
+
+Spend:
+POST /wallets/spend
+
+Bonus:
+POST /wallets/bonus
+
+
+##  Production Testing
+
+The live deployment was tested for:
+
+- Idempotent top-ups
+- Insufficient balance validation
+- Double-entry ledger integrity
+- Transaction persistence in Postgres.
