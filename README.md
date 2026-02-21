@@ -662,6 +662,11 @@ POST /wallets/spend
 Bonus:
 POST /wallets/bonus
 
+Note:
+The root path (/) is not defined and will return 404.
+Please use the documented endpoints or Swagger UI.
+
+
 
 ##  Production Testing
 
